@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Superhéroes</string>
+
+    <string name="hero_centella_name">Centella</string>
+    <string name="hero_centella_description">Corre más rápido que la luz y puede detener el tiempo por unos segundos para salvar a quien lo necesite.</string>
+
+    <string name="hero_relampago_name">Relámpago</string>
+    <string name="hero_relampago_description">Controla la electricidad a voluntad y puede cargar cualquier dispositivo con solo tocarlo.</string>
+
+    <string name="hero_escudo_name">Escudo Titán</string>
+    <string name="hero_escudo_description">Genera campos de fuerza indestructibles para proteger a la ciudad de cualquier amenaza.</string>
+
+    <string name="hero_fenix_name">Fénix Escarlata</string>
+    <string name="hero_fenix_description">Renace de sus propias cenizas y controla el fuego sin sufrir jamás una quemadura.</string>
+
+    <string name="hero_prisma_name">Prisma</string>
+    <string name="hero_prisma_description">Manipula la luz para volverse invisible y crear ilusiones que confunden a sus enemigos.</string>
+
+    <string name="hero_zafiro_name">Zafiro</string>
+    <string name="hero_zafiro_description">Su piel se convierte en un cristal irrompible, capaz de resistir el impacto de un tren.</string>
+
+    <string name="hero_marea_name">Marea</string>
+    <string name="hero_marea_description">Domina las corrientes de agua y puede respirar bajo el mar sin ningún esfuerzo.</string>
+
+    <string name="hero_gaviota_name">Gaviota Nocturna</string>
+    <string name="hero_gaviota_description">Vuela silenciosamente entre los rascacielos y vigila la ciudad durante la noche.</string>
+
+    <string name="hero_eclipse_name">Eclipse</string>
+    <string name="hero_eclipse_description">Puede fundirse con las sombras y aparecer donde menos se lo espera.</string>
+
+    <string name="hero_lobo_name">Lobo de Acero</string>
+    <string name="hero_lobo_description">Posee una fuerza y velocidad sobrehumanas gracias a un exoesqueleto de su propia creación.</string>
+
+    <string name="hero_aurora_name">Aurora</string>
+    <string name="hero_aurora_description">Absorbe la energía solar y la libera en ráfagas de luz capaces de cegar a sus rivales.</string>
+
+    <string name="hero_cometa_name">Cometa</string>
+    <string name="hero_cometa_description">Deja una estela de energía al volar y puede alcanzar velocidades orbitales en segundos.</string>
+</resources>
